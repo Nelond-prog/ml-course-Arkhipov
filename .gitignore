@@ -1,0 +1,18 @@
+# Служебные файлы Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+
+# Виртуальные окружения
+.venv/
+venv/
+
+# Логи обучения CatBoost
+catboost_info/
+
+# Системные и редакторские файлы
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
