@@ -1,0 +1,87 @@
+{
+  "student": "Архипов Кирилл Владимирович",
+  "group": "АСОиУбз-23-2",
+  "module": "module-2-house-prices",
+  "random_state": 123,
+  "n_train_clean": 1458,
+  "n_features": 218,
+  "best_model": "Weighted Voting Blend (бонус)",
+  "cv_best_params": {
+    "ridge": {
+      "alpha": 200.0
+    },
+    "lasso": {
+      "alpha": 0.005
+    },
+    "elasticnet": {
+      "alpha": 0.01,
+      "l1_ratio": 0.4
+    }
+  },
+  "lasso_feature_selection": {
+    "dropped_zero_weights": 154,
+    "kept_active_weights": 64
+  },
+  "models": [
+    {
+      "Модель": "Weighted Voting Blend (бонус)",
+      "RMSE (log)": 0.1086,
+      "MAE (log)": 0.0762,
+      "R² (log)": 0.9256,
+      "RMSE (USD)": 18526.0,
+      "MAE (USD)": 12644.0,
+      "R² (USD)": 0.9399,
+      "Время (сек)": 0.234
+    },
+    {
+      "Модель": "Lasso (L1)",
+      "RMSE (log)": 0.1095,
+      "MAE (log)": 0.078,
+      "R² (log)": 0.9243,
+      "RMSE (USD)": 19016.0,
+      "MAE (USD)": 13000.0,
+      "R² (USD)": 0.9366,
+      "Время (сек)": 0.506
+    },
+    {
+      "Модель": "ElasticNet (L1+L2)",
+      "RMSE (log)": 0.1098,
+      "MAE (log)": 0.0785,
+      "R² (log)": 0.9239,
+      "RMSE (USD)": 19028.0,
+      "MAE (USD)": 13116.0,
+      "R² (USD)": 0.9366,
+      "Время (сек)": 0.697
+    },
+    {
+      "Модель": "LightGBM Regressor (бонус)",
+      "RMSE (log)": 0.1154,
+      "MAE (log)": 0.0794,
+      "R² (log)": 0.9161,
+      "RMSE (USD)": 19412.0,
+      "MAE (USD)": 13342.0,
+      "R² (USD)": 0.934,
+      "Время (сек)": 0.201
+    },
+    {
+      "Модель": "Ridge (L2)",
+      "RMSE (log)": 0.1163,
+      "MAE (log)": 0.0829,
+      "R² (log)": 0.9146,
+      "RMSE (USD)": 20577.0,
+      "MAE (USD)": 14040.0,
+      "R² (USD)": 0.9258,
+      "Время (сек)": 4.563
+    },
+    {
+      "Модель": "Linear Regression (OLS)",
+      "RMSE (log)": 0.1257,
+      "MAE (log)": 0.0873,
+      "R² (log)": 0.9003,
+      "RMSE (USD)": 22086.0,
+      "MAE (USD)": 14861.0,
+      "R² (USD)": 0.9145,
+      "Время (сек)": 0.046
+    }
+  ]
+}
