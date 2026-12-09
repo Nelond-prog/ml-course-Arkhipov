@@ -1,0 +1,106 @@
+{
+  "student": "Архипов Кирилл Владимирович",
+  "group": "АСОиУбз-23-2",
+  "module": "module-3-churn",
+  "random_state": 77,
+  "n_samples": 7043,
+  "n_features": 25,
+  "best_model": "LightGBM (Optuna)",
+  "optuna": {
+    "n_trials": 40,
+    "base_cv_roc_auc": 0.8314,
+    "best_cv_roc_auc": 0.8482,
+    "cv_delta": 0.0168,
+    "best_params": {
+      "n_estimators": 500,
+      "num_leaves": 36,
+      "max_depth": 3,
+      "learning_rate": 0.011354387731316777,
+      "subsample": 0.6522606652293427,
+      "colsample_bytree": 0.5769151890130422,
+      "min_child_samples": 28,
+      "reg_alpha": 4.219575433426434,
+      "reg_lambda": 0.001148973825061475
+    }
+  },
+  "shap_top6_mean_abs": {
+    "Contract": 0.6764,
+    "tenure": 0.2738,
+    "TechSupport": 0.2592,
+    "MonthlyCharges": 0.2421,
+    "OnlineSecurity": 0.2297,
+    "TenureYears": 0.1129
+  },
+  "models": [
+    {
+      "Модель": "LightGBM (Optuna)",
+      "Accuracy": 0.7395,
+      "Precision": 0.5059,
+      "Recall": 0.7968,
+      "F1-score": 0.6189,
+      "ROC-AUC": 0.8451,
+      "Brier Score": 0.1661,
+      "Время (сек)": 0.42
+    },
+    {
+      "Модель": "Calibrated LightGBM (Platt, бонус)",
+      "Accuracy": 0.7963,
+      "Precision": 0.6355,
+      "Recall": 0.5455,
+      "F1-score": 0.5871,
+      "ROC-AUC": 0.8445,
+      "Brier Score": 0.1366,
+      "Время (сек)": 0.851
+    },
+    {
+      "Модель": "Soft Voting (4 ансамбля, бонус)",
+      "Accuracy": 0.7608,
+      "Precision": 0.5339,
+      "Recall": 0.7781,
+      "F1-score": 0.6333,
+      "ROC-AUC": 0.8441,
+      "Brier Score": 0.1605,
+      "Время (сек)": 1.391
+    },
+    {
+      "Модель": "XGBoost",
+      "Accuracy": 0.7693,
+      "Precision": 0.5485,
+      "Recall": 0.7406,
+      "F1-score": 0.6303,
+      "ROC-AUC": 0.8418,
+      "Brier Score": 0.158,
+      "Время (сек)": 0.233
+    },
+    {
+      "Модель": "Random Forest",
+      "Accuracy": 0.7594,
+      "Precision": 0.5328,
+      "Recall": 0.7594,
+      "F1-score": 0.6262,
+      "ROC-AUC": 0.8412,
+      "Brier Score": 0.1611,
+      "Время (сек)": 0.334
+    },
+    {
+      "Модель": "CatBoost",
+      "Accuracy": 0.7622,
+      "Precision": 0.5369,
+      "Recall": 0.7594,
+      "F1-score": 0.629,
+      "ROC-AUC": 0.8389,
+      "Brier Score": 0.1612,
+      "Время (сек)": 0.744
+    },
+    {
+      "Модель": "LightGBM (базовый)",
+      "Accuracy": 0.7566,
+      "Precision": 0.5295,
+      "Recall": 0.7433,
+      "F1-score": 0.6185,
+      "ROC-AUC": 0.8371,
+      "Brier Score": 0.1614,
+      "Время (сек)": 0.121
+    }
+  ]
+}
